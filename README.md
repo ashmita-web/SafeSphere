@@ -4,6 +4,9 @@
 
 SafeSphere AI is an AI-powered women's safety platform that proactively identifies unsafe locations using community reports, public datasets, and real-time contextual information. Instead of reacting after an incident occurs, SafeSphere predicts location risk, recommends safer routes, and provides explainable AI insights to help women make informed travel decisions while enabling authorities to improve urban safety.
 
+## 🌐 Live Demo
+
+🔗 **https://safesphere-safety.lovable.app/**
 ---
 
 ## 🌟 Problem Statement
