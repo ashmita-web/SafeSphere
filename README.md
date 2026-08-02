@@ -173,16 +173,6 @@ This enables data-driven urban planning and smarter public safety initiatives.
 
 ---
 
-## 📸 Screenshots
-
-> Add application screenshots here.
-
-| Landing Page | Dashboard | Route Recommendation |
-|--------------|-----------|----------------------|
-| *(Add Image)* | *(Add Image)* | *(Add Image)* |
-
----
-
 ## ⚙️ Installation
 
 ```bash
